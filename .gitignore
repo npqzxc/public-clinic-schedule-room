@@ -1,3 +1,15 @@
 patch/*
 !patch/.gitkeep
+data/*
+!data/.gitkeep
+target/
+out/
+*.log
+*.class
+.mvn/
+.idea/
+.vscode/
+.project
+.classpath
+.settings/
 .DS_Store
